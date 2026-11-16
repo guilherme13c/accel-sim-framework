@@ -22,3 +22,6 @@ CLAUDE.md
 AGENTS.md
 .cursor
 .serena
+
+# Local experiments repository
+experiments/
